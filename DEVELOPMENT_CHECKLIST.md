@@ -1,0 +1,26 @@
+# Development checklist
+
+- [x] Fabric 1.21.11 metadata and Java 21 target.
+- [x] Separate player progression components, persistence, respawn copy and owner-only sync.
+- [ ] Validate progression, tracks and reward claims across reconnect, death, End return and owner-only sync on a dedicated server; test malformed-save recovery and backups.
+- [x] Independent namespaced level 0–50 tracks with progress, using the existing player component.
+- [x] Versioned JDK-typed Fabric entrypoint for server-side track interoperability without Core compile-time types.
+- [x] Read-only progression snapshot entrypoint and Loader capability for separately installed consumers.
+- [ ] Validate progression snapshot integration in-game and on a dedicated server.
+- [x] Record player deaths and directly attributed living-entity kills.
+- [x] Reusable, caller-managed server-thread cooldown utility.
+- [x] Versioned JDK-typed cooldown entrypoint with a shared manager per running server.
+- [ ] Runtime-test cooldown interoperability and coordinate a common server-wide clock among consumers.
+- [x] Per-player reward claim and choice ledger with duplicate-claim protection and permanent retraction records.
+- [x] Versioned JDK-typed Fabric entrypoint for server-side reward ledger interoperability without Core compile-time types.
+- [x] Survivor tree with K-key illustrated GUI, credited-kill and crop-harvest points, and six server-checked combat and gathering unlocks.
+- [ ] Validate skill unlocks, effects, persistence, respawn and owner sync in-game and on a dedicated server.
+- [ ] Add anti-farming rules, skill reset, additional trees, ranks and balancing if desired.
+- [ ] Implement reward eligibility, delivery, retraction costs and crash-safe reconciliation in consuming mods.
+- [ ] Runtime-test Combat against the track entrypoint; Combat reportedly compiles with it, but direct linked Core API compilation remains unresolved.
+- [ ] Implement Adventure's Forgotten Depths, Hollow King participant tracking, rewards and four choices.
+- [ ] Define and implement progression rewards, level curves and attributes.
+- [ ] Implement Everbound Combat weapon categories, mastery gain, level-up rules and gameplay.
+- [ ] Implement ability systems and integrate cooldown ownership and lifecycle.
+- [ ] Build the nine companion mods and remaining planned UI, commands and gameplay systems.
+- [ ] Exercise dedicated-server and multiplayer behavior in a running game.

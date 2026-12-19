@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "everbound_core",
+  "version": "${version}",
+  "provides": ["everbound_core_progression_snapshot_v1"],
+  "name": "Everbound Core",
+  "description": "Shared player progression and cooldown foundations for Everbound SMP.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.everbound.core.EverboundCore"],
+    "client": ["dev.everbound.core.client.EverboundCoreClient"],
+    "cardinal-components": ["dev.everbound.core.progression.ProgressionComponents"],
+    "everbound_core:progression_snapshot_v1": ["dev.everbound.core.progression.ProgressionSnapshotInterop"],
+    "everbound_core:progression_tracks_v1": ["dev.everbound.core.progression.ProgressionInterop"],
+    "everbound_core:reward_ledger_v1": ["dev.everbound.core.progression.RewardInterop"],
+    "everbound_core:cooldowns_v1": ["dev.everbound.core.cooldown.CooldownInterop"]
+  },
+  "custom": {
+    "cardinal-components": ["everbound_core:progression"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "owo-lib": ">=0.13.0",
+    "cardinal-components-base": ">=7.3.1",
+    "cardinal-components-entity": ">=7.3.1"
+  }
+}
